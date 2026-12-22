@@ -6,9 +6,9 @@ Nearly all code and analysis was written by the agents. I set the goals, fix rul
 
 ## Where it stands (21 December 2026)
 
-- **Accuracy on known objects:** 635 known objects recovered blind on 2021 DECam frames; for 392 reference objects the median offset from MPC orbits is **0.075″**, 98 % within 0.25″. Our positions agree with the observatory pipeline's own MPC-reported positions for the same exposures to a median of 0.096″.
+- **Accuracy on known objects:** 635 known objects recovered blind on 2021 DECam frames; for 392 reference objects the median offset from MPC orbits is **0.075″**, 98 % within 0.25″. Our positions agree with the observatory pipeline's own MPC-reported positions for the same exposures to a median of 0.096″, including a small constant offset between the two reductions (see the status).
 - **Candidates:** 36 bodies (304 positions) with no catalogue match after independent re-measurement; 12 assembled, not yet submitted (18 December).
-- **Outside record:** on 20 and 21 December 2026 observations of six distant objects (148 positions) and of five known objects (53 positions) were reported to the MPC, after one identification of a known object on 2 December. Receipt was acknowledged; **there are no MPC decisions or designations yet**, and my verification as an archival submitter (requested 16 December) is pending.
+- **Outside record:** from 19 to 21 December 2026 observations of seven distant objects (159 positions; the 11 of one of them were marked by the MPC as near-duplicates, so another observer probably reported it earlier) and of five known objects (53 positions) were reported to the MPC, after one identification of a known object on 2 December. Receipt was acknowledged; **there are no MPC decisions or designations yet**, and my verification as an archival submitter (requested 16 December) is pending.
 - **Failure on record:** the deep stacked search for distant objects failed its own control on 18 December 2026 and passed it on 20 December after a masking error was fixed (details in the status).
 
 Full status: [`STATUS.md`](STATUS.md).
